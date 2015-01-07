@@ -1,4 +1,4 @@
-[https://www.dropbox.com/sh/d4wwodgyafhzl3a/AADu7ORzC8r4vj-Pfq5fblWBa?dl=0](Photoshop Files)
+[Photoshop Files](https://www.dropbox.com/sh/d4wwodgyafhzl3a/AADu7ORzC8r4vj-Pfq5fblWBa?dl=0)
 In this folder are all of the photoshop files. I have gone through and vetted all of the graphics, measurements and whatnot. This will offer a good guide for creating the different kinds of pages. The first two files within are the "Home Page", "Features Pages", and the "Link Page" (Link Page is the one that links from the  home page under the "Making", "Distribution", and "More" categories)
 
 From what I can tell we have four unique templates for pages. 
