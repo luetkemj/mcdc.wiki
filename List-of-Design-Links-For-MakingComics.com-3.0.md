@@ -30,7 +30,7 @@ These are the two icons for the link list pages. They will appear on a lot of pa
 - **Icons**
 These are all the icons that need to appear on the homepage and the subsequent link list pages. They are numbered and named according to a codex that I created on the key for the sorting system I designed. 
 
-Zip
+- **Zip**
 For what its worth, these are all of the files for the icons in their original zipped state. 
 
 
